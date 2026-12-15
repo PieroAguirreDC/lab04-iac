@@ -1,4 +1,4 @@
-<img width="830" height="597" alt="image" src="https://github.com/user-attachments/assets/99759c72-1816-4d0e-ab52-91c061a3731a" /># Laboratorio 04 – IaC con Terraform y Docker
+# Laboratorio 04 – IaC con Terraform y Docker
 
 Despliegue de dos entornos aislados (DEV y QA) con Terraform y el provider `kreuzwerker/docker`. Cada entorno tiene su propia red y tres contenedores: Frontend (nginx), Backend (node) y BD (postgres).
 
